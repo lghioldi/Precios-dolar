@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-08T06:58:46.290Z",
+  "updatedAt": "2026-12-08T19:26:53.193Z",
   "items": {
     "oficial": {
       "label": "Dólar oficial",
       "price": 1643.94,
-      "at": "2026-12-08T03:56:08.022-03:00",
+      "at": "2026-12-08T16:26:10.092-03:00",
       "trend": "flat",
       "note": "Compra $ 1.590,07 · 0,00% vs. ayer"
     },
     "blue": {
       "label": "Dólar blue",
       "price": 1660,
-      "at": "2026-12-08T03:56:08.214-03:00",
+      "at": "2026-12-08T16:26:10.092-03:00",
       "trend": "flat",
       "note": "Compra $ 1.640,00 · 0,00% vs. ayer"
     },
     "bolsa": {
       "label": "Dólar MEP (bolsa)",
       "price": 1657.04,
-      "at": "2026-12-08T03:56:08.181-03:00",
+      "at": "2026-12-08T16:26:10.092-03:00",
       "trend": "flat",
       "note": "Compra $ 1.657,04 · 0,00% vs. ayer"
     },
     "tarjeta": {
       "label": "Dólar tarjeta",
       "price": 2138.5,
-      "at": "2026-12-08T03:56:08.004-03:00",
+      "at": "2026-12-08T16:26:10.092-03:00",
       "trend": "flat",
       "note": "Compra $ 2.138,50 · 0,00% vs. ayer"
     }
