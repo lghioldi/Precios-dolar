@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-11T01:06:34.969Z",
+  "updatedAt": "2026-12-11T16:53:52.293Z",
   "items": {
     "oficial": {
       "label": "Dólar oficial",
-      "price": 1653.75,
-      "at": "2026-12-10T22:05:48.830-03:00",
+      "price": 1654.25,
+      "at": "2026-12-11T13:51:06.520-03:00",
       "trend": "up",
-      "note": "Compra $ 1.599,23 · +0,39% vs. ayer"
+      "note": "Compra $ 1.599,92 · +0,03% vs. ayer"
     },
     "blue": {
       "label": "Dólar blue",
       "price": 1670,
-      "at": "2026-12-10T22:05:48.831-03:00",
-      "trend": "down",
-      "note": "Compra $ 1.650,00 · -0,30% vs. ayer"
+      "at": "2026-12-11T13:51:06.522-03:00",
+      "trend": "flat",
+      "note": "Compra $ 1.650,00 · 0,00% vs. ayer"
     },
     "bolsa": {
       "label": "Dólar MEP (bolsa)",
-      "price": 1653.87,
-      "at": "2026-12-10T22:05:48.846-03:00",
-      "trend": "down",
-      "note": "Compra $ 1.653,87 · -0,24% vs. ayer"
+      "price": 1660.2,
+      "at": "2026-12-11T13:51:06.519-03:00",
+      "trend": "up",
+      "note": "Compra $ 1.660,20 · +0,38% vs. ayer"
     },
     "tarjeta": {
       "label": "Dólar tarjeta",
       "price": 2151.5,
-      "at": "2026-12-10T22:05:48.824-03:00",
-      "trend": "up",
-      "note": "Compra $ 2.151,50 · +0,30% vs. ayer"
+      "at": "2026-12-11T13:51:06.519-03:00",
+      "trend": "flat",
+      "note": "Compra $ 2.151,50 · 0,00% vs. ayer"
     }
   },
   "errors": []
